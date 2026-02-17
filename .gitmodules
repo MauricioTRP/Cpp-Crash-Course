@@ -1,0 +1,9 @@
+[submodule "Clase03"]
+	path = Clase03
+	url = https://github.com/MauricioTRP/Clase03.git
+[submodule "Clase05"]
+	path = Clase05
+	url = https://github.com/MauricioTRP/basic_cpp_boilerplate_cmake.git
+[submodule "Clase06"]
+	path = Clase06
+	url = https://github.com/MauricioTRP/classes_basics_cpp.git
